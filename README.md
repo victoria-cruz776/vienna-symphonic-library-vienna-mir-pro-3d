@@ -74,3 +74,4 @@ Both hosts can render through the plug-in offline, and the stems stay in the con
 Vienna Symphonic Library, MIR Pro 3D and Synchron Stage are trademarks of Vienna Symphonic Library GmbH. This page describes the Windows 3.4 release line; venue names and bundled impulse response content are licensed from the vendor and shipped with the installer.
 
 <!-- m:e18ebd37ac -->
+
